@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sentiment Analyzer 😊</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <div class="container">
+        <h1>Sentiment Analyzer</h1>
+        <textarea id="userInput" placeholder="Type something..."></textarea>
+        <button onclick="analyzeSentiment()">Analyze</button>
+
+        <div class="emoji-container">
+            <span id="negative" class="emoji">😞</span>
+            <span id="neutral" class="emoji">😐</span>
+            <span id="positive" class="emoji">😀</span>
+        </div>
+
+        <p id="result"></p>
+    </div>
+
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>
